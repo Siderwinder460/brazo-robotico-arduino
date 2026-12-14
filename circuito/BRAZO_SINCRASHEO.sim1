@@ -1,0 +1,223 @@
+<circuit version="1.1.0" rev="1912+dfsg-4build3" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Servo" CircId="Servo-17" mainComp="false" Show_id="true" Show_Val="false" Pos="8,-480" rotation="0" hflip="1" vflip="1" label="Hombro" idLabPos="-16,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" Speed="0.2 _sec/60º" MinPulse="1000 _us" MaxPulse="2000 _us" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" />
+
+<item itemtype="Ground" CircId="Ground-51" mainComp="false" Show_id="false" Show_Val="false" Pos="-688,-512" rotation="-90" hflip="1" vflip="1" label="Ground-51" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-35" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="116,-88" rotation="0" hflip="1" vflip="1" label="Perilla Pinza" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="10000 Ω" Value_Ohm="7950 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Ground" CircId="Ground-91" mainComp="false" Show_id="false" Show_Val="false" Pos="-412,-332" rotation="-90" hflip="1" vflip="1" label="Ground-91" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-84" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-752,-364" rotation="0" hflip="1" vflip="1" label="Resistor-84" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Servo" CircId="Servo-5" mainComp="false" Show_id="true" Show_Val="false" Pos="-32,-600" rotation="0" hflip="1" vflip="1" label="Base" idLabPos="-16,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" Speed="0.2 _sec/60º" MinPulse="1000 _us" MaxPulse="2000 _us" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" />
+
+<item itemtype="LedRgb" CircId="LedRgb-57" mainComp="false" Show_id="false" Show_Val="false" Pos="-704,-464" rotation="0" hflip="1" vflip="1" label="LedRgb-57" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" CommonCathode="true" Threshold_R="2.4 V" MaxCurrent_R="0.03 A" Resistance_R="0.6 Ω" Threshold_G="3.5 V" MaxCurrent_G="0.03 A" Resistance_G="0.6 Ω" Threshold_B="3.5 V" MaxCurrent_B="0.03 A" Resistance_B="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-25" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-268" rotation="0" hflip="1" vflip="1" label="Ground-25" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-21" mainComp="false" Show_id="false" Show_Val="false" Pos="-164,-404" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-21" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-26" mainComp="false" Show_id="false" Show_Val="false" Pos="-140,-308" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-26" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Ground" CircId="Ground-56" mainComp="false" Show_id="false" Show_Val="false" Pos="-628,-464" rotation="-90" hflip="1" vflip="1" label="Ground-56" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-9" mainComp="false" Show_id="false" Show_Val="false" Pos="28,84" rotation="0" hflip="1" vflip="1" label="Ground-9" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-36" mainComp="false" Show_id="false" Show_Val="false" Pos="160,-68" rotation="0" hflip="1" vflip="1" label="Ground-36" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-44" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-848,-496" rotation="0" hflip="1" vflip="1" label="Resistor-44" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Hd44780" CircId="Hd44780-37" mainComp="false" Show_id="true" Show_Val="false" Pos="-692,160" rotation="720" hflip="1" vflip="1" label="Hd44780-37" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2 _Rows" Cols="16 _Columns" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-34" mainComp="false" Show_id="false" Show_Val="false" Pos="68,-88" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-34" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-15" mainComp="false" Show_id="false" Show_Val="false" Pos="436,-40" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-15" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Ground" CircId="Ground-16" mainComp="false" Show_id="false" Show_Val="false" Pos="-112,-472" rotation="0" hflip="1" vflip="1" label="Ground-16" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-86" mainComp="false" Show_id="false" Show_Val="false" Pos="-552,-400" rotation="-90" hflip="1" vflip="1" label="Ground-86" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-19" mainComp="false" Show_id="false" Show_Val="false" Pos="-64,-360" rotation="0" hflip="1" vflip="1" label="Ground-19" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-99" mainComp="false" Show_id="false" Show_Val="false" Pos="-324,-96" rotation="-180" hflip="1" vflip="1" label="Ground-99" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-55" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-788,-448" rotation="0" hflip="1" vflip="1" label="Resistor-55" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="LedRgb" CircId="LedRgb-41" mainComp="false" Show_id="false" Show_Val="false" Pos="-764,-512" rotation="0" hflip="1" vflip="1" label="LedRgb-41" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" CommonCathode="true" Threshold_R="2.4 V" MaxCurrent_R="0.03 A" Resistance_R="0.6 Ω" Threshold_G="3.5 V" MaxCurrent_G="0.03 A" Resistance_G="0.6 Ω" Threshold_B="3.5 V" MaxCurrent_B="0.03 A" Resistance_B="0.6 Ω" />
+
+<item itemtype="LedRgb" CircId="LedRgb-92" mainComp="false" Show_id="false" Show_Val="false" Pos="-568,-332" rotation="0" hflip="1" vflip="1" label="LED PINZA" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" CommonCathode="true" Threshold_R="2.4 V" MaxCurrent_R="0.03 A" Resistance_R="0.6 Ω" Threshold_G="3.5 V" MaxCurrent_G="0.03 A" Resistance_G="0.6 Ω" Threshold_B="3.5 V" MaxCurrent_B="0.03 A" Resistance_B="0.6 Ω" />
+
+<item itemtype="Servo" CircId="Servo-20" mainComp="false" Show_id="true" Show_Val="false" Pos="56,-368" rotation="0" hflip="1" vflip="1" label="Codo" idLabPos="-16,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" Speed="0.2 _sec/60º" MinPulse="1000 _us" MaxPulse="2000 _us" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-100" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-320,-52" rotation="0" hflip="1" vflip="1" label="Resistor-100" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="10000 Ω" />
+
+<item itemtype="Ground" CircId="Ground-33" mainComp="false" Show_id="false" Show_Val="false" Pos="224,-20" rotation="0" hflip="1" vflip="1" label="Ground-33" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-252,-636" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-7" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-4" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="484,-40" rotation="0" hflip="1" vflip="1" label="Potentiometer-4" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="10000 Ω" Value_Ohm="8560 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Servo" CircId="Servo-27" mainComp="false" Show_id="true" Show_Val="false" Pos="80,-272" rotation="0" hflip="1" vflip="1" label="Pinza" idLabPos="-16,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" Speed="0.2 _sec/60º" MinPulse="1000 _us" MaxPulse="2000 _us" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" />
+
+<item itemtype="LedRgb" CircId="LedRgb-87" mainComp="false" Show_id="false" Show_Val="false" Pos="-628,-400" rotation="0" hflip="1" vflip="1" label="LedRgb-87" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" CommonCathode="true" Threshold_R="2.4 V" MaxCurrent_R="0.03 A" Resistance_R="0.6 Ω" Threshold_G="3.5 V" MaxCurrent_G="0.03 A" Resistance_G="0.6 Ω" Threshold_B="3.5 V" MaxCurrent_B="0.03 A" Resistance_B="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-38" mainComp="false" Show_id="false" Show_Val="false" Pos="-668,288" rotation="0" hflip="1" vflip="1" label="Ground-38" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-31" mainComp="false" Show_id="false" Show_Val="false" Pos="132,-40" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-31" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Resistor" CircId="Resistor-90" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-652,-316" rotation="0" hflip="1" vflip="1" label="Resistor-90" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Ground" CircId="Ground-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-152,-592" rotation="0" hflip="1" vflip="1" label="Ground-6" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Subcircuit" CircId="Mega-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-120,-144" rotation="0" hflip="1" vflip="1" label="Mega-1" idLabPos="-16.8376,-18.3162" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega2560-63" Frequency="16 MHz" Program="brazo_robotico.ino.hex" Auto_Load="false" saveEepr="true" SerialMon="-1" />
+</item>
+
+<item itemtype="Ground" CircId="Ground-30" mainComp="false" Show_id="false" Show_Val="false" Pos="368,-20" rotation="0" hflip="1" vflip="1" label="Ground-30" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Push" CircId="Push-93" mainComp="false" Show_id="false" Show_Val="false" Pos="-396,-56" rotation="0" hflip="1" vflip="1" label="Push-93" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1 _Poles" />
+
+<item itemtype="Resistor" CircId="Resistor-54" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-828,-428" rotation="0" hflip="1" vflip="1" label="Resistor-54" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-96" mainComp="false" Show_id="false" Show_Val="false" Pos="-496,-36" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-96" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-32" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="180,-40" rotation="0" hflip="1" vflip="1" label="Potentiometer-32" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="10000 Ω" Value_Ohm="10000 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Resistor" CircId="Resistor-85" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-712,-384" rotation="0" hflip="1" vflip="1" label="Resistor-85" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-29" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="324,-40" rotation="0" hflip="1" vflip="1" label="Potentiometer-29" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="10000 Ω" Value_Ohm="500 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-28" mainComp="false" Show_id="false" Show_Val="false" Pos="276,-40" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-28" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Ground" CircId="Ground-8" mainComp="false" Show_id="false" Show_Val="false" Pos="528,-20" rotation="0" hflip="1" vflip="1" label="Ground-8" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="SerialTerm" CircId="SerialTerm-102" mainComp="false" Show_id="false" Show_Val="false" Pos="-208,-36" rotation="0" hflip="-1" vflip="1" label="SerialTerm-102" idLabPos="-20,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Baudrate="9600 _Bauds" DataBits="8 _Bits" StopBits="1 _Bits" SerialMon="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-18" mainComp="false" Show_id="false" Show_Val="false" Pos="-212,-516" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-18" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Resistor" CircId="Resistor-42" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-888,-476" rotation="0" hflip="1" vflip="1" label="Resistor-42" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-89" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-692,-296" rotation="0" hflip="1" vflip="1" label="Resistor-89" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Node" CircId="Node-101" mainComp="false" Pos="-380,-56" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="Ground-56-Gnd" endpinid="LedRgb-57-Pin3" pointList="-644,-464,-688,-464" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Servo-5-in0" endpinid="Fixed Voltage-7-outnod" pointList="-80,-616,-80,-636,-236,-636" />
+
+<item itemtype="Connector" uid="Connector-30" startpinid="Servo-20-in0" endpinid="Fixed Voltage-21-outnod" pointList="8,-384,8,-404,-148,-404" />
+
+<item itemtype="Connector" uid="Connector-69" startpinid="Resistor-44-rPin" endpinid="LedRgb-41-Pin1" pointList="-832,-496,-816,-496,-816,-512,-780,-512" />
+
+<item itemtype="Connector" uid="Connector-46" startpinid="Potentiometer-29-PinB" endpinid="Ground-30-Gnd" pointList="340,-40,368,-40,368,-36" />
+
+<item itemtype="Connector" uid="Connector-207" startpinid="Resistor-89-lPin" endpinid="Mega-1-28" pointList="-708,-296,-708,-100,-80,-100,-80,-120" />
+
+<item itemtype="Connector" uid="Connector-41" startpinid="Servo-27-in0" endpinid="Fixed Voltage-26-outnod" pointList="32,-288,32,-308,-124,-308" />
+
+<item itemtype="Connector" uid="Connector-208" startpinid="Resistor-90-lPin" endpinid="Mega-1-29" pointList="-668,-316,-668,-172,-80,-172,-80,-128" />
+
+<item itemtype="Connector" uid="Connector-149" startpinid="Resistor-44-lPin" endpinid="Mega-1-23" pointList="-864,-496,-932,-496,-932,-164,-104,-164,-104,-128" />
+
+<item itemtype="Connector" uid="Connector-179" startpinid="Resistor-42-lPin" endpinid="Mega-1-22" pointList="-904,-476,-904,-112,-104,-112,-104,-120" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="Mega-1-A0" endpinid="Potentiometer-4-PinM" pointList="32,24,484,24,484,-24" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Resistor-54-rPin" endpinid="LedRgb-57-Pin0" pointList="-812,-428,-740,-428,-740,-472,-720,-472" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="Servo-20-in1" endpinid="Ground-19-Gnd" pointList="8,-368,-64,-368,-64,-376" />
+
+<item itemtype="Connector" uid="Connector-166" startpinid="Resistor-84-rPin" endpinid="LedRgb-87-Pin0" pointList="-736,-364,-664,-364,-664,-408,-644,-408" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="Mega-1-2" endpinid="Servo-5-in2" pointList="-112,-8,-284,-8,-284,-584,-80,-584" />
+
+<item itemtype="Connector" uid="Connector-170" startpinid="Resistor-84-lPin" endpinid="Mega-1-26" pointList="-768,-364,-768,-104,-88,-104,-88,-120" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="Servo-17-in1" endpinid="Ground-16-Gnd" pointList="-40,-480,-112,-480,-112,-488" />
+
+<item itemtype="Connector" uid="Connector-48" startpinid="Potentiometer-29-PinM" endpinid="Mega-1-A1" pointList="324,-24,324,16,32,16" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="Servo-17-in0" endpinid="Fixed Voltage-18-outnod" pointList="-40,-496,-40,-516,-196,-516" />
+
+<item itemtype="Connector" uid="Connector-50" startpinid="Potentiometer-32-PinB" endpinid="Ground-33-Gnd" pointList="196,-40,224,-40,224,-36" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="Fixed Voltage-31-outnod" endpinid="Potentiometer-32-PinA" pointList="148,-40,164,-40" />
+
+<item itemtype="Connector" uid="Connector-189" startpinid="Push-93-pinP0" endpinid="Fixed Voltage-96-outnod" pointList="-412,-56,-412,-36,-480,-36" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Potentiometer-35-PinM" endpinid="Mega-1-A3" pointList="116,-72,116,0,32,0" />
+
+<item itemtype="Connector" uid="Connector-172" startpinid="Resistor-85-lPin" endpinid="Mega-1-27" pointList="-728,-384,-784,-384,-784,-200,-88,-200,-88,-128" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="Fixed Voltage-15-outnod" endpinid="Potentiometer-4-PinA" pointList="452,-40,468,-40" />
+
+<item itemtype="Connector" uid="Connector-60" startpinid="Hd44780-37-dataPin5" endpinid="Mega-1-9" pointList="-612,168,-612,208,-244,208,-244,56,-112,56" />
+
+<item itemtype="Connector" uid="Connector-52" startpinid="Potentiometer-32-PinM" endpinid="Mega-1-A2" pointList="180,-24,180,8,32,8" />
+
+<item itemtype="Connector" uid="Connector-209" startpinid="SerialTerm-102-pin0" endpinid="Mega-1-0" pointList="-184,-44,-124,-44,-124,-24,-112,-24" />
+
+<item itemtype="Connector" uid="Connector-45" startpinid="Fixed Voltage-28-outnod" endpinid="Potentiometer-29-PinA" pointList="292,-40,308,-40" />
+
+<item itemtype="Connector" uid="Connector-58" startpinid="Hd44780-37-PinEn" endpinid="Mega-1-11" pointList="-660,168,-660,216,-220,216,-220,72,-112,72" />
+
+<item itemtype="Connector" uid="Connector-169" startpinid="Resistor-85-rPin" endpinid="LedRgb-87-Pin1" pointList="-696,-384,-680,-384,-680,-400,-644,-400" />
+
+<item itemtype="Connector" uid="Connector-196" startpinid="Push-93-switch0pinN" endpinid="Node-101-0" pointList="-380,-56,-380,-56" />
+
+<item itemtype="Connector" uid="Connector-177" startpinid="Resistor-54-lPin" endpinid="Mega-1-24" pointList="-844,-428,-844,-108,-96,-108,-96,-120" />
+
+<item itemtype="Connector" uid="Connector-37" startpinid="Servo-20-in2" endpinid="Mega-1-4" pointList="8,-352,40,-352,40,8,-112,8" />
+
+<item itemtype="Connector" uid="Connector-120" startpinid="Resistor-55-lPin" endpinid="Mega-1-25" pointList="-804,-448,-804,-196,-96,-196,-96,-128" />
+
+<item itemtype="Connector" uid="Connector-54" startpinid="Potentiometer-35-PinB" endpinid="Ground-36-Gnd" pointList="132,-88,160,-88,160,-84" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="Servo-5-in1" endpinid="Ground-6-Gnd" pointList="-80,-600,-152,-600,-152,-608" />
+
+<item itemtype="Connector" uid="Connector-39" startpinid="Servo-17-in2" endpinid="Mega-1-3" pointList="-40,-464,-256,-464,-256,0,-112,0" />
+
+<item itemtype="Connector" uid="Connector-183" startpinid="Resistor-90-rPin" endpinid="LedRgb-92-Pin1" pointList="-636,-316,-620,-316,-620,-332,-584,-332" />
+
+<item itemtype="Connector" uid="Connector-42" startpinid="Servo-27-in1" endpinid="Ground-25-Gnd" pointList="32,-272,-72,-272,-72,-284" />
+
+<item itemtype="Connector" uid="Connector-63" startpinid="Ground-38-Gnd" endpinid="Hd44780-37-PinRW" pointList="-668,272,-668,168" />
+
+<item itemtype="Connector" uid="Connector-167" startpinid="Ground-86-Gnd" endpinid="LedRgb-87-Pin3" pointList="-568,-400,-612,-400" />
+
+<item itemtype="Connector" uid="Connector-210" startpinid="Mega-1-1" endpinid="SerialTerm-102-pin1" pointList="-112,-16,-128,-16,-128,-28,-184,-28" />
+
+<item itemtype="Connector" uid="Connector-53" startpinid="Fixed Voltage-34-outnod" endpinid="Potentiometer-35-PinA" pointList="84,-88,100,-88" />
+
+<item itemtype="Connector" uid="Connector-195" startpinid="Node-101-1" endpinid="Resistor-100-lPin" pointList="-380,-56,-352,-56,-352,-52,-336,-52" />
+
+<item itemtype="Connector" uid="Connector-96" startpinid="Resistor-42-rPin" endpinid="LedRgb-41-Pin0" pointList="-872,-476,-800,-476,-800,-520,-780,-520" />
+
+<item itemtype="Connector" uid="Connector-62" startpinid="Hd44780-37-dataPin7" endpinid="Mega-1-7" pointList="-596,168,-596,172,-260,172,-260,32,-112,32" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="Mega-1-GND2" endpinid="Ground-9-Gnd" pointList="32,56,32,68,28,68" />
+
+<item itemtype="Connector" uid="Connector-198" startpinid="Resistor-100-rPin" endpinid="Ground-99-Gnd" pointList="-304,-52,-304,-80,-324,-80" />
+
+<item itemtype="Connector" uid="Connector-181" startpinid="Ground-91-Gnd" endpinid="LedRgb-92-Pin3" pointList="-428,-332,-552,-332" />
+
+<item itemtype="Connector" uid="Connector-197" startpinid="Node-101-2" endpinid="Mega-1-6" pointList="-380,-56,-380,4,-280,4,-280,24,-112,24" />
+
+<item itemtype="Connector" uid="Connector-180" startpinid="Resistor-89-rPin" endpinid="LedRgb-92-Pin0" pointList="-676,-296,-604,-296,-604,-340,-584,-340" />
+
+<item itemtype="Connector" uid="Connector-59" startpinid="Hd44780-37-dataPin4" endpinid="Mega-1-10" pointList="-620,168,-620,212,-236,212,-236,64,-112,64" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Potentiometer-4-PinB" endpinid="Ground-8-Gnd" pointList="500,-40,528,-40,528,-36" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="Hd44780-37-PinRS" endpinid="Mega-1-12" pointList="-676,168,-676,220,-112,220,-112,80" />
+
+<item itemtype="Connector" uid="Connector-44" startpinid="Servo-27-in2" endpinid="Mega-1-5" pointList="32,-256,-240,-256,-240,16,-112,16" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="Resistor-55-rPin" endpinid="LedRgb-57-Pin1" pointList="-772,-448,-756,-448,-756,-464,-720,-464" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Hd44780-37-dataPin6" endpinid="Mega-1-8" pointList="-604,168,-604,184,-252,184,-252,48,-112,48" />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="Ground-51-Gnd" endpinid="LedRgb-41-Pin3" pointList="-704,-512,-748,-512" />
+
+</circuit>

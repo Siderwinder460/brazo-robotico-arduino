@@ -1,0 +1,11 @@
+# Archivos locales y temporales
+/demo/
+/build/
+*.sim1~
+*.bak
+*.eep
+*.elf
+*.map
+*.with_bootloader.hex
+.DS_Store
+Thumbs.db
