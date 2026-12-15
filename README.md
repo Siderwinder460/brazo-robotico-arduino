@@ -95,9 +95,7 @@ Otras capturas: [compilación en Ubuntu](evidencias/compilacion-ubuntu.webp), [i
 
 ## Integrantes
 
-- Alejandro: programación del Arduino.
-- Integrante A: circuito en SimulIDE.
-- Integrante B: teoría y diagramas.
-- Integrante C: presentación, repositorio y documentación.
-
-La prueba en otra computadora con Linux queda pendiente.
+- Alejandro Garcia
+- Alejandro Paton
+- Dylan Morales
+- Abner Ayllon
